@@ -1,0 +1,4 @@
+SpeechRecognition[audio]>=3.10
+pyttsx3>=2.90
+pyautogui>=0.9.54
+pillow>=10.0
